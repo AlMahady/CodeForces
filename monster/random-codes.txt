@@ -36,4 +36,7 @@ cerebro expo credentials.json
 keystore.jsk is in the drive of mp2
 
 iloveyou
-135 : 594983004+MMmm
+aWxvdmV5b3UKMTM1bWFpbCA6IDU5NDk4MzAwNCtNTW1tCm1wOiA1OTQ5ODMwMDQrTU1NbW1tCm1wMjogNTk0OTgzMDA0CgpiYyA6IEFsNTk0OTgzMDA0K00=
+
+YmMgOiBBbDU5NDk4MzAwNCtN
+
